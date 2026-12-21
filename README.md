@@ -4,6 +4,12 @@
 
 [View on the App Store](https://apps.apple.com/us/app/takeflight-a-bird-life/id6758803964)
 
+<p>
+  <img src="docs/screenshots/start.jpg" alt="Flying over the Belle Isle map with hunger, babies, and danger bars" width="270">
+  <img src="docs/screenshots/build-nest.jpg" alt="Build Your Home memory game" width="270">
+  <img src="docs/screenshots/escape-predator.jpg" alt="Avoid Predators timing game" width="270">
+</p>
+
 ## Stack
 
 Swift, SwiftUI, SpriteKit, SwiftData, Game Center, AVFoundation
@@ -40,8 +46,8 @@ The app is a SwiftUI shell with SpriteKit scenes embedded using `SpriteView`. Al
 
 ## Requirements
 
-- Xcode 15+
-- iOS 17+
+- Xcode 26+
+- iOS 18+
 - Swift 5.9+
 
 ## Setup
@@ -50,7 +56,7 @@ The app is a SwiftUI shell with SpriteKit scenes embedded using `SpriteView`. Al
 git clone https://github.com/jaidenhenley/TakeFlight.git
 ```
 
-Open `TakeFlight.xcodeproj` in Xcode and run. Or use the TestFlight link above.
+Open `BirdSim.xcodeproj` in Xcode and run. Or download it from the App Store link above.
 
 ## Team
 
@@ -58,7 +64,7 @@ Built by a team of 5 at the Apple Developer Academy | MSU Detroit. I owned Game 
 
 ## Developers
 
-Jaiden Henley | [Portfolio](https://jaidenhenley.github.io/JaidenHenleyPort/) | [LinkedIn](https://www.linkedin.com/in/jaiden-henley) | [jaidenhenleydev@gmail.com](mailto:jaidenhenleydev@gmail.com)
+Jaiden Henley | [Portfolio](https://jaidenhenley.com) | [LinkedIn](https://www.linkedin.com/in/jaiden-henley) | [jaidenhenleydev@gmail.com](mailto:jaidenhenleydev@gmail.com)
 
 George Clinkscales | [Portfolio](https://geoclink.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/george-clinkscales/) | [1lclink2@att.net](mailto:1lclink2@att.net)
 
